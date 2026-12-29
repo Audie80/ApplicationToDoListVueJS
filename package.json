@@ -19,7 +19,7 @@
     "cypress": "^16.7.0",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.14.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "vite": "^8.4.4"
   },
   "browserslist": [
