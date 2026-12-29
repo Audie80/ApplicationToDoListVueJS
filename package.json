@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "cypress": "^16.7.0",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.14.0",
