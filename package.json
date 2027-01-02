@@ -20,7 +20,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.1",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   },
   "browserslist": [
     "> 1%",
